@@ -175,3 +175,4 @@ test activity 2026-09-30 backfill entry 2
 test activity 2026-10-01 backfill entry 1
 test activity 2026-10-01 backfill entry 2
 test activity 2026-10-02 backfill entry 1
+test activity 2026-10-02 backfill entry 2
