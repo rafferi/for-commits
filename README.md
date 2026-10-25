@@ -64,3 +64,4 @@ test activity 2026-10-24 entry 1
 test activity 2026-10-24 entry 2
 test activity 2026-10-25 entry 1
 test activity 2026-10-25 entry 2
+test activity 2026-10-25 entry 3
