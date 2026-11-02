@@ -80,3 +80,4 @@ test activity 2026-10-31 entry 2
 test activity 2026-11-01 entry 1
 test activity 2026-11-02 entry 1
 test activity 2026-11-02 entry 2
+test activity 2026-11-02 entry 3
