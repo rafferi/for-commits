@@ -300,3 +300,4 @@ test activity 2026-12-03 backfill entry 1
 test activity 2026-12-03 backfill entry 2
 test activity 2026-12-03 backfill entry 3
 test activity 2026-12-04 backfill entry 1
+test activity 2026-12-04 backfill entry 2
